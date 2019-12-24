@@ -62,6 +62,6 @@ Download 7zip
 
 ### Windows Event Subscriptions problems
 
-**Q: What if added subscription, but there are no events and after a while it fails with "Access denied"?**
+**Q: What if I added subscription, but there are no events and after a while it fails with "Access denied"?**
 
-There could be the problem with your firewall, we solved it by completely disabling.
+There could be the problem with your firewall, we solved it by completely disabling firewall.
